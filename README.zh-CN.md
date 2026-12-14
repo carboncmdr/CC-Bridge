@@ -314,4 +314,4 @@ CC-Bridge 基于 **MIT 许可证** 开源——见 [LICENSE.md](LICENSE.md)。
 
 版权所有 (c) 2026 **All Contributors**。
 
-**署名方式：** 如果 CC-Bridge 对你有帮助，欢迎致谢（非强制）。请在任何副本或衍生项目中保留版权声明与许可证文件，并注明来源：https://github.com/xhqing/CC-Bridge。
+**署名方式：** 如果 CC-Bridge 对你有帮助，欢迎致谢（非强制）。请在任何副本或衍生项目中保留版权声明与许可证文件，并注明来源：https://github.com/carboncmdr/CC-Bridge。
